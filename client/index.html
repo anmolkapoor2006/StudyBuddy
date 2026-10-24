@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary Search & Indexing Meta Tags -->
+    <title>FocusBuddy | Distraction-Free Learning & Focus Tracker</title>
+    <meta
+      name="title"
+      content="FocusBuddy | Distraction-Free Learning & Focus Tracker"
+    />
+    <meta
+      name="description"
+      content="FocusBuddy is the distraction-free learning platform: turn YouTube playlists and courses into focused workspaces with auto-resuming progress, curated DSA sheets, and streak tracking."
+    />
+    <meta
+      name="keywords"
+      content="FocusBuddy, YouTube Course Tracker, Distraction Free Learning, DSA Sheets, Striver SDE, NeetCode 150, Study Tracker, Learning Streak"
+    />
+    <meta name="author" content="FocusBuddy Team" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="googlebot" content="index, follow" />
+    <link rel="canonical" href="https://focusbuddy.dev" />
+
+    <!-- Favicon Suite (FocusBuddy Official Brand Logo) -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Mobile & PWA Theme Metadata -->
+    <meta name="application-name" content="FocusBuddy" />
+    <meta name="apple-mobile-web-app-title" content="FocusBuddy" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#030005" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FocusBuddy" />
+    <meta property="og:url" content="https://focusbuddy.dev" />
+    <meta
+      property="og:title"
+      content="FocusBuddy — Distraction-Free Courses & Focus Tracking"
+    />
+    <meta
+      property="og:description"
+      content="Turn YouTube playlists into structured learning workspaces with auto-resuming progress and curated DSA roadmaps."
+    />
+    <meta
+      property="og:image"
+      content="/og-image.png"
+    />
+    <meta
+      property="og:image:secure_url"
+      content="/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="FocusBuddy Developer Learning Ecosystem" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://focusbuddy.dev" />
+    <meta
+      name="twitter:title"
+      content="FocusBuddy — Code, Study & Track"
+    />
+    <meta
+      name="twitter:description"
+      content="Turn YouTube courses into focused workspaces, track DSA sheets, and build consistency with daily heatmaps."
+    />
+    <meta
+      name="twitter:image"
+      content="/og-image.png"
+    />
+    <meta name="twitter:image:alt" content="FocusBuddy Developer Workspace" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&family=Space+Grotesk:wght@600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org JSON-LD Structured Data for Google Rich Snippets -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "@id": "https://focusbuddy.dev/#webapp",
+            "name": "FocusBuddy",
+            "url": "https://focusbuddy.dev",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript. Requires HTML5.",
+            "author": {
+              "@type": "Person",
+              "name": "Anmol Kapoor"
+            },
+            "description": "All-in-one developer learning ecosystem: 4,500+ curated DSA problems, ad-free YouTube playlist workspace with auto-resuming progress, and coding progress tracking.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": [
+              "Distraction-free YouTube course hub with auto-resume",
+              "Lesson checklist and video progress tracker",
+              "Curated DSA & CP sheets: Striver SDE 180, Striver A2Z, NeetCode 150, SQL 75, Codeforces Ladder",
+              "Core Computer Science Prephub (OS, DBMS, Networks, SQL)",
+              "GitHub-style contribution heatmap and daily coding streaks"
+            ],
+            "screenshot": "/og-image.png"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://focusbuddy.dev/#author",
+            "name": "Anmol Kapoor",
+            "jobTitle": "Software Developer"
+          }
+        ]
+      }
+    </script>
+
+    <!-- Pre-paint Theme & Skin Init (Prevents FOUC & Migrates Legacy Storage) -->
+    <script>
+      (function() {
+        try {
+          var savedTheme = localStorage.getItem("focusbuddy_theme") || localStorage.getItem("studybuddy_theme");
+          var theme = savedTheme === "light" ? "light" : "dark";
+
+          var root = document.documentElement;
+          root.classList.remove("light", "dark", "theme-web");
+          root.classList.add(theme);
+          root.setAttribute("data-theme", theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <script
+      type="module"
+      src="/src/main.jsx"
+    ></script>
+  </body>
+</html>
