@@ -23,12 +23,13 @@ const connectDB = async () => {
     return mongoose.connection;
   }
 
-  if (!process.env.MONGO_URI) {
+  const mongoUri = process.env.MONGO_URI?.trim();
+  if (!mongoUri) {
     throw new Error("MONGO_URI environment variable is missing.");
   }
 
   try {
-    const conn = await mongoose.connect(process.env.MONGO_URI, {
+    const conn = await mongoose.connect(mongoUri, {
       serverSelectionTimeoutMS: 15000,
       connectTimeoutMS: 15000,
     });
