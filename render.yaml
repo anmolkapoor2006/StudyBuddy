@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: studybuddy-api
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 5000
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        value: mongodb+srv://workspaceanmol_db_user:r9ik7WPJc1RCa9nr@cluster0.f0ygciu.mongodb.net
+      - key: JWT_SECRET
+        value: JWT_SECRET_2026
+      - key: GOOGLE_CLIENT_ID
+        value: 335660674340-b6b1c34hkc49nst5bri7lfv0cerfp5m8.apps.googleusercontent.com
+      - key: DEVELOPER_EMAIL
+        value: workspace.anmol@gmail.com
+      - key: YOUTUBE_API_KEY
+        value: AIzaSyBkkYucIx5SE-RPa0FV_-JGAtFQH5JKxtg
