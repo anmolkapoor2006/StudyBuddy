@@ -66,7 +66,7 @@ export default function AuthPage() {
       import.meta.env.VITE_GOOGLE_CLIENT_ID ||
       customClientIdInput ||
       localStorage.getItem("studybuddy_google_client_id") ||
-      ""
+      "335660674340-b6b1c34hkc49nst5bri7lfv0cerfp5m8.apps.googleusercontent.com"
     ).trim();
   }, [customClientIdInput]);
 
