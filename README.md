@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎯 FocusBuddy
+# 🎯 StudyBuddy
 
 ### The Developer Learning Ecosystem & Coding Practice Hub
 
@@ -20,7 +20,7 @@
 
 ## 🚀 Overview
 
-**FocusBuddy** unifies the modern software engineer's preparation journey into a single, distraction-free command center. Instead of juggling scattered browser tabs across YouTube, spreadsheets, and problem lists, FocusBuddy organizes your curriculum, code practice, and progress tracking:
+**StudyBuddy** unifies the modern software engineer's preparation journey into a single, distraction-free command center. Instead of juggling scattered browser tabs across YouTube, spreadsheets, and problem lists, StudyBuddy organizes your curriculum, code practice, and progress tracking:
 
 1. **Course Video Workspace**: Turn any public YouTube playlist into an ad-free interactive course with automatic playback resume.
 2. **Core CS Prep Hub**: Master foundational engineering topics across Operating Systems, DBMS, Computer Networks, and SQL 75.
@@ -119,7 +119,7 @@ flowchart TD
 ## 📂 Project Structure
 
 ```text
-FocusBuddy/
+StudyBuddy/
 ├── client/                     # Frontend Application (React 19 + Vite)
 │   ├── public/                 # Favicons, webmanifest, and static assets
 │   ├── src/
@@ -158,7 +158,7 @@ FocusBuddy/
 Create a `.env` file inside `server/`:
 ```env
 PORT=5000
-MONGO_URI=mongodb://localhost:27017/focusbuddy
+MONGO_URI=mongodb://localhost:27017/studybuddy
 JWT_SECRET=your_super_secret_jwt_key
 YOUTUBE_API_KEY=your_google_youtube_api_key
 ```

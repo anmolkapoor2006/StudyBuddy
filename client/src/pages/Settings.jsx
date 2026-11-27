@@ -436,7 +436,7 @@ export default function Settings() {
               <SettingsItem
                 icon={Info}
                 title="Version Control"
-                subtitle="FocusBuddy Build System"
+                subtitle="StudyBuddy Build System"
                 right={
                   <div className="flex items-center gap-2">
                     <span className="font-mono text-xs text-neutral-400">

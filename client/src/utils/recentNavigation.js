@@ -1,7 +1,5 @@
-const PLAYLIST_KEY = "focusbuddy_recent_playlist";
-const PLAYER_KEY = "focusbuddy_recent_player";
-const LEGACY_PLAYLIST_KEY = "studybuddy_recent_playlist";
-const LEGACY_PLAYER_KEY = "studybuddy_recent_player";
+const PLAYLIST_KEY = "studybuddy_recent_playlist";
+const PLAYER_KEY = "studybuddy_recent_player";
 
 export function saveRecentPlaylist(playlist) {
   if (!playlist) return;
@@ -17,7 +15,7 @@ export function saveRecentPlaylist(playlist) {
 }
 
 export function getRecentPlaylist() {
-  const data = localStorage.getItem(PLAYLIST_KEY) || localStorage.getItem(LEGACY_PLAYLIST_KEY);
+  const data = localStorage.getItem(PLAYLIST_KEY);
   return data ? JSON.parse(data) : null;
 }
 
@@ -36,6 +34,6 @@ export function saveRecentPlayer(playlistId, video) {
 }
 
 export function getRecentPlayer() {
-  const data = localStorage.getItem(PLAYER_KEY) || localStorage.getItem(LEGACY_PLAYER_KEY);
+  const data = localStorage.getItem(PLAYER_KEY);
   return data ? JSON.parse(data) : null;
 }

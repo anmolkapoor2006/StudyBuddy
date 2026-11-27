@@ -1,7 +1,7 @@
 import { Code2 } from "lucide-react";
 
 /**
- * FocusBuddy Official Brand Logo:
+ * StudyBuddy Official Brand Logo:
  * - Crisp, perfectly proportioned squircle with signature gradient (#BA3C3C -> #E04D4D)
  * - Centered white Code2 (</>) emblem with balanced line weight
  * - Subtle inner ring highlight and rich brand ambient glow
@@ -53,7 +53,7 @@ export default function Logo({
         <div className={`flex flex-col justify-center leading-none ${textClassName}`}>
           <div className="flex items-center gap-1.5">
             <span className="font-brand font-bold text-lg tracking-tight text-slate-900 dark:text-white">
-              Focus
+              Study
             </span>
             <span className="font-brand font-black text-lg bg-gradient-to-r from-[#FF4D4D] via-[#FF6E6E] to-[#FFA270] bg-clip-text text-transparent">
               Buddy

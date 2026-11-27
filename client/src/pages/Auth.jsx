@@ -256,7 +256,7 @@ export default function AuthPage() {
           }`}
         >
           <Loader
-            text="Loading FocusBuddy..."
+            text="Loading StudyBuddy..."
             subtitle="Preparing secure authentication."
             fullscreen
           />
@@ -292,7 +292,7 @@ export default function AuthPage() {
       <div className="absolute bottom-1/4 left-1/4 w-96 h-96 rounded-full bg-violet-600/10 blur-[140px] pointer-events-none" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 rounded-full bg-red-500/12 blur-3xl pointer-events-none -z-10" />
 
-      {/* BACKGROUND "FOCUSBUDDY" WATERMARK */}
+      {/* BACKGROUND "STUDYBUDDY" WATERMARK */}
       <div className="absolute inset-0 pointer-events-none flex items-center justify-center opacity-[0.035] z-0 select-none">
         <div className="relative flex items-center justify-center">
           <div
@@ -302,7 +302,7 @@ export default function AuthPage() {
               transformOrigin: "center",
             }}
           >
-            FOCUSBUDDY
+            STUDYBUDDY
           </div>
         </div>
       </div>
@@ -317,7 +317,7 @@ export default function AuthPage() {
           <Logo size="lg" />
           <div className="flex flex-col justify-center">
             <span className="text-white font-['Fraunces',serif] font-bold text-xl sm:text-2xl tracking-tight leading-tight group-hover:text-white/90 transition-colors">
-              FocusBuddy
+              StudyBuddy
             </span>
             <span className="text-neutral-400 font-['Courier_Prime',monospace] font-bold text-[10px] sm:text-[11px] tracking-wider leading-tight mt-0.5">
               Focus • Study • Track
@@ -376,7 +376,7 @@ export default function AuthPage() {
               </div>
               <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-white font-['Fraunces',serif]">
                 {referralState === "success"
-                  ? (authenticatedUser?.name ? `Welcome, ${authenticatedUser.name}!` : "Welcome to FocusBuddy!")
+                  ? (authenticatedUser?.name ? `Welcome, ${authenticatedUser.name}!` : "Welcome to StudyBuddy!")
                   : "Verifying with Google..."}
               </h2>
               <p className="text-xs text-neutral-400 max-w-xs mx-auto leading-relaxed">
@@ -395,7 +395,7 @@ export default function AuthPage() {
             </div>
 
             <span className="text-[10px] text-neutral-500 font-mono tracking-wider">
-              {referralState === "success" ? "Redirecting in 3... 2... 1..." : "Connecting to FocusBuddy Server..."}
+              {referralState === "success" ? "Redirecting in 3... 2... 1..." : "Connecting to StudyBuddy Server..."}
             </span>
           </div>
         </div>

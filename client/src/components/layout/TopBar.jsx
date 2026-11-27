@@ -204,7 +204,7 @@ export default function TopBar({ title, showBack = false, onMenuClick }) {
           <button
             onClick={() => navigate("/dashboard")}
             className="flex items-center gap-2.5 font-brand tracking-tight group cursor-pointer text-left focus:outline-none select-none py-1"
-            title="FocusBuddy Dashboard"
+            title="StudyBuddy Dashboard"
           >
             <Logo size="sm" />
             <div className="flex items-baseline">
@@ -213,7 +213,7 @@ export default function TopBar({ title, showBack = false, onMenuClick }) {
                   isWeb ? "text-[var(--bone)]" : "text-slate-900 dark:text-white group-hover:text-red-600 dark:group-hover:text-neutral-100"
                 }`}
               >
-                Focus
+                Study
               </span>
               <span
                 className={`text-lg sm:text-xl font-black ${

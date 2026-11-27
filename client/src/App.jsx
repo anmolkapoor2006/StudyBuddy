@@ -61,15 +61,15 @@ const PROTECTED_ROUTES = [
 ];
 
 const PAGE_TITLES = {
-  "/": "FocusBuddy | Developer Learning Ecosystem & Practice Hub",
-  "/practice": "Practice Studio — Striver SDE, NeetCode & CP Sheets | FocusBuddy",
-  "/youtube": "Ad-Free YouTube Courses & Video Workspace | FocusBuddy",
-  "/library": "Your Learning Library | FocusBuddy",
-  "/prephub": "Prephub — CS Core Subjects & Interview Roadmap | FocusBuddy",
-  "/dashboard": "Dashboard & Activity Heatmap | FocusBuddy",
-  "/settings": "Account Settings & Preferences | FocusBuddy",
-  "/login": "Sign In | FocusBuddy",
-  "/signup": "Create Account | FocusBuddy",
+  "/": "StudyBuddy | Developer Learning Ecosystem & Practice Hub",
+  "/practice": "Practice Studio — Striver SDE, NeetCode & CP Sheets | StudyBuddy",
+  "/youtube": "Ad-Free YouTube Courses & Video Workspace | StudyBuddy",
+  "/library": "Your Learning Library | StudyBuddy",
+  "/prephub": "Prephub — CS Core Subjects & Interview Roadmap | StudyBuddy",
+  "/dashboard": "Dashboard & Activity Heatmap | StudyBuddy",
+  "/settings": "Account Settings & Preferences | StudyBuddy",
+  "/login": "Sign In | StudyBuddy",
+  "/signup": "Create Account | StudyBuddy",
 };
 
 function PageRouteHandler() {
@@ -79,7 +79,7 @@ function PageRouteHandler() {
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     const matchedTitle =
       PAGE_TITLES[pathname] ||
-      (pathname.startsWith("/playlist/") ? "Course Player | FocusBuddy" : "FocusBuddy | Code, Study & Track");
+      (pathname.startsWith("/playlist/") ? "Course Player | StudyBuddy" : "StudyBuddy | Code, Study & Track");
     document.title = matchedTitle;
   }, [pathname]);
 

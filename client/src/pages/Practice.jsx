@@ -1088,7 +1088,7 @@ export default function Practice() {
                                   type="button"
                                   onClick={() => openStufu(prob, true)}
                                   className="px-2.5 py-1 rounded-lg bg-gradient-to-r from-[#BA3C3C] to-[#E04D4D] hover:opacity-90 text-white font-semibold transition flex items-center gap-1 text-[11px] cursor-pointer shadow-xs"
-                                  title="Open in split-screen FocusBuddy studio"
+                                  title="Open in split-screen StudyBuddy studio"
                                 >
                                   <Code2 className="w-3 h-3" />
                                   <span>Code</span>

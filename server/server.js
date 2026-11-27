@@ -122,7 +122,7 @@ app.use(globalLimiter);
 app.get(["/", "/api", "/api/health"], (req, res) => {
   res.status(200).json({
     success: true,
-    message: "FocusBuddy API is running.",
+    message: "StudyBuddy API is running.",
   });
 });
 
@@ -154,12 +154,12 @@ const PORT = process.env.PORT || 5000;
 
 if (require.main === module) {
   const server = app.listen(PORT, () => {
-    console.log(`🚀 FocusBuddy API running on http://localhost:${PORT}`);
+    console.log(`🚀 StudyBuddy API running on http://localhost:${PORT}`);
   });
 
   server.on("error", (err) => {
     if (err.code === "EADDRINUSE") {
-      console.error(`⚠️ Port ${PORT} is already in use by another running FocusBuddy server process.`);
+      console.error(`⚠️ Port ${PORT} is already in use by another running StudyBuddy server process.`);
       process.exit(1);
     }
   });

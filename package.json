@@ -1,8 +1,8 @@
 {
-  "name": "focusbuddy",
+  "name": "studybuddy",
   "version": "1.0.0",
   "private": true,
-  "description": "FocusBuddy - Modern Learning Ecosystem & Practice Tracker",
+  "description": "StudyBuddy - Modern Learning Ecosystem & Practice Tracker",
   "author": "Anmol Kapoor",
   "main": "server/server.js",
   "scripts": {

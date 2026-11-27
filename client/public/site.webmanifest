@@ -1,6 +1,6 @@
 {
-  "name": "FocusBuddy — Developer Learning & Practice Hub",
-  "short_name": "FocusBuddy",
+  "name": "StudyBuddy — Developer Learning & Practice Hub",
+  "short_name": "StudyBuddy",
   "description": "All-in-one developer workspace: 4,500+ curated DSA problems (Striver SDE 180, NeetCode 150), distraction-free YouTube course hub, and coding progress tracking.",
   "start_url": "/",
   "display": "standalone",

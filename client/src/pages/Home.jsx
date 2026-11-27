@@ -609,7 +609,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ── THE OLD WAY VS FOCUSBUDDY WAY ──────────────────────────────── */}
+        {/* ── THE OLD WAY VS STUDYBUDDY WAY ──────────────────────────────── */}
         <section className="py-20">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
@@ -643,10 +643,10 @@ export default function Home() {
                 </ul>
               </div>
 
-              {/* FocusBuddy Way */}
+              {/* StudyBuddy Way */}
               <div className="p-7 rounded-2xl bg-emerald-500/5 border border-emerald-500/20">
                 <h3 className="text-base font-bold text-emerald-600 dark:text-emerald-400 mb-4 flex items-center gap-2">
-                  <span>The FocusBuddy Ecosystem</span>
+                  <span>The StudyBuddy Ecosystem</span>
                 </h3>
                 <ul className="space-y-3 text-xs text-slate-600 dark:text-neutral-300">
                   <li className="flex items-start gap-2">
@@ -674,7 +674,7 @@ export default function Home() {
               Ready to Accelerate Your Developer Prep?
             </h2>
             <p className="mt-3 text-white/90 text-sm sm:text-base max-w-xl mx-auto">
-              Join FocusBuddy today and turn disorganized study sessions into a high-retention engineering habit.
+              Join StudyBuddy today and turn disorganized study sessions into a high-retention engineering habit.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
               <Link
@@ -706,7 +706,7 @@ export default function Home() {
                 <Logo size="md" showText={true} />
               </Link>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-neutral-400 leading-relaxed max-w-sm">
-                FocusBuddy is an open-source, distraction-free developer learning ecosystem. Transform public YouTube courses into structured course studios, master 4,500+ curated interview problems, and maintain daily coding consistency.
+                StudyBuddy is an open-source, distraction-free developer learning ecosystem. Transform public YouTube courses into structured course studios, master 4,500+ curated interview problems, and maintain daily coding consistency.
               </p>
 
               {/* Creator Attribution Badge */}
@@ -830,7 +830,7 @@ export default function Home() {
           {/* Bottom Copyright Sub-bar */}
           <div className="pt-8 border-t border-slate-200 dark:border-neutral-800 text-center text-xs text-slate-500 dark:text-neutral-400">
             <p>
-              © {new Date().getFullYear()} FocusBuddy. Clean, distraction-free developer learning.
+              © {new Date().getFullYear()} StudyBuddy. Clean, distraction-free developer learning.
             </p>
           </div>
         </div>

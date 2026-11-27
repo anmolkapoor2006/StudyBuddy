@@ -176,7 +176,7 @@ export default function Sidebar({ isOpen, setIsOpen }) {
 
         {/* Footer info */}
         <div className="pt-4 border-t border-slate-200 dark:border-neutral-800/80 flex items-center justify-between px-1 text-[11px] text-slate-500 dark:text-neutral-500 font-mono">
-          <span>FocusBuddy v1.0</span>
+          <span>StudyBuddy v1.0</span>
           <span>Focus &amp; Practice</span>
         </div>
       </aside>

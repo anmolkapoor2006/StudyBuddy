@@ -175,7 +175,7 @@ export default function Dashboard() {
             Failed to load dashboard
           </h2>
           <p className="text-xs text-neutral-400 max-w-sm mb-6">
-            We couldn't connect to the FocusBuddy API server. Please check your network or try again.
+            We couldn't connect to the StudyBuddy API server. Please check your network or try again.
           </p>
           <button
             type="button"

@@ -170,7 +170,7 @@ export default function YouTubeHub() {
         variant="primary"
         isOpen={showResyncModal}
         title="Resync Playlist?"
-        message="FocusBuddy will check YouTube for newly added videos. Your progress, notes, and completed videos will be preserved."
+        message="StudyBuddy will check YouTube for newly added videos. Your progress, notes, and completed videos will be preserved."
         loading={syncing}
         loadingText="Syncing..."
         confirmText="Resync Playlist"

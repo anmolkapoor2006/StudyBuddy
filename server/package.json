@@ -1,7 +1,7 @@
 {
-  "name": "focusbuddy-server",
+  "name": "studybuddy-server",
   "version": "1.0.0",
-  "description": "Backend API for FocusBuddy - A modern learning ecosystem & practice tracker.",
+  "description": "Backend API for StudyBuddy - A modern learning ecosystem & practice tracker.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

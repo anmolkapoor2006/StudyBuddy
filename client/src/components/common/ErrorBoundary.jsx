@@ -12,7 +12,7 @@ export default class ErrorBoundary extends React.Component {
   }
 
   componentDidCatch(error, errorInfo) {
-    console.error("FocusBuddy ErrorBoundary caught an error:", error, errorInfo);
+    console.error("StudyBuddy ErrorBoundary caught an error:", error, errorInfo);
   }
 
   handleReload = () => {

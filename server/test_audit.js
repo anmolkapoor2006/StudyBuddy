@@ -36,7 +36,7 @@ function assert(condition, testName, details = "") {
 
 async function runAudit() {
   console.log("\n🚀 ===============================================");
-  console.log("   FOCUSBUDDY BACKEND COMPREHENSIVE QA AUDIT");
+  console.log("   STUDYBUDDY BACKEND COMPREHENSIVE QA AUDIT");
   console.log("===============================================\n");
 
   try {
