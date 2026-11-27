@@ -37,6 +37,7 @@ app.use(
     contentSecurityPolicy: false,
     crossOriginEmbedderPolicy: false,
     crossOriginOpenerPolicy: { policy: "same-origin-allow-popups" },
+    crossOriginResourcePolicy: { policy: "cross-origin" },
   })
 );
 
@@ -151,10 +152,11 @@ app.use((req, res, next) => {
 app.use(errorHandler);
 
 const PORT = process.env.PORT || 5000;
+const HOST = process.env.HOST || (process.env.NODE_ENV === "production" ? "0.0.0.0" : "127.0.0.1");
 
 if (require.main === module) {
-  const server = app.listen(PORT, () => {
-    console.log(`🚀 StudyBuddy API running on http://localhost:${PORT}`);
+  const server = app.listen(PORT, HOST, () => {
+    console.log(`🚀 StudyBuddy API running on http://${HOST === "0.0.0.0" ? "localhost" : HOST}:${PORT}`);
   });
 
   server.on("error", (err) => {

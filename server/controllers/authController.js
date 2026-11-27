@@ -3,7 +3,8 @@ const generateToken = require("../utils/generateToken");
 const userResponse = require("../utils/userResponse");
 const { OAuth2Client } = require("google-auth-library");
 
-const googleClient = new OAuth2Client(process.env.GOOGLE_CLIENT_ID);
+const DEFAULT_GOOGLE_CLIENT_ID = "335660674340-b6b1c34hkc49nst5bri7lfv0cerfp5m8.apps.googleusercontent.com";
+const googleClient = new OAuth2Client(process.env.GOOGLE_CLIENT_ID || DEFAULT_GOOGLE_CLIENT_ID);
 
 const COOKIE_OPTIONS = {
   httpOnly: true,
@@ -73,7 +74,7 @@ exports.googleAuth = async (req, res) => {
     // 1. Try verifying as Google ID Token (3-segment JWT)
     if (typeof credential === "string" && credential.split(".").length === 3) {
       try {
-        const configuredAudience = process.env.GOOGLE_CLIENT_ID?.trim();
+        const configuredAudience = (process.env.GOOGLE_CLIENT_ID || DEFAULT_GOOGLE_CLIENT_ID)?.trim();
         const ticket = await googleClient.verifyIdToken({
           idToken: credential,
           ...(configuredAudience ? { audience: configuredAudience } : {}),
