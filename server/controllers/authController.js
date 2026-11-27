@@ -4,7 +4,10 @@ const userResponse = require("../utils/userResponse");
 const { OAuth2Client } = require("google-auth-library");
 
 const DEFAULT_GOOGLE_CLIENT_ID = "335660674340-b6b1c34hkc49nst5bri7lfv0cerfp5m8.apps.googleusercontent.com";
-const googleClient = new OAuth2Client(process.env.GOOGLE_CLIENT_ID || DEFAULT_GOOGLE_CLIENT_ID);
+const googleClient = new OAuth2Client(
+  process.env.GOOGLE_CLIENT_ID || DEFAULT_GOOGLE_CLIENT_ID,
+  process.env.GOOGLE_CLIENT_SECRET
+);
 
 const COOKIE_OPTIONS = {
   httpOnly: true,
